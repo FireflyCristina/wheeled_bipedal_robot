@@ -1,0 +1,91 @@
+{
+  "status": "current_best",
+  "scope": "real_robot_deployment",
+  "selected_on": "2026-12-22",
+  "name": "107R2 RC600",
+  "documentation": "docs/107R2_BEST.md",
+  "platformio_environment": "trace-107r2",
+  "serial_banner": "107R2/20 RC600",
+  "serial_baud": 921600,
+  "training": {
+    "parent": {
+      "path": "sim/runs/106_cold_fit2/best.pt",
+      "sha256": "85ecad987d7460a639c2c4375d05327c7616cff45e8a5a407d64398291278cec",
+      "step": 55
+    },
+    "teacher": {
+      "path": "sim/runs/107_gain_height/best.pt",
+      "sha256": "b5a127d401875344a8bada6e73aa18eacfd389d2a4db4e858201b395c7083ccd",
+      "step": 20,
+      "validation_return": 0.7356583476066589
+    },
+    "student": {
+      "path": "release/107-step020/student.pt",
+      "sha256": "fc1e83c03b5941f821bcac343dbbc7f63e41fbceb5e6a6460a232115e0beeb07",
+      "width": 8,
+      "distillation_step": 7500
+    }
+  },
+  "deployment": {
+    "mode": "C",
+    "algorithm": "Predict",
+    "mode_id": 3,
+    "wheel_ms": 5,
+    "servo_ms": 20,
+    "observation_lags": [
+      0,
+      1,
+      2,
+      4,
+      10,
+      20
+    ],
+    "stick_centers": [
+      985,
+      1024,
+      1000,
+      1014
+    ],
+    "deadband": 35,
+    "full_ch2_le": 280,
+    "full_ch2_ge": 1720,
+    "normal_mps": 0.5,
+    "boost_mps": 0.75,
+    "hold_ms": 600,
+    "ramp_ms": 600
+  },
+  "source_files": [
+    {
+      "path": "src/weights_107.h",
+      "sha256": "64476023afe9e86cb744e5616a946cd593feeb1a7975e18dfa2674c933ecdbac"
+    },
+    {
+      "path": "src/policy_104.h",
+      "sha256": "e1b73e4f1cd37860573c2257093948ddd8a3ad1af7d7cbfa15c828c4e7dc5811"
+    },
+    {
+      "path": "src/assist_107.h",
+      "sha256": "c85a684d0585e9a5fe01689542b285366dc84079b4e7662c843eba9099b8942a"
+    },
+    {
+      "path": "src/assist_107r2.h",
+      "sha256": "cf305b19f0862779e68938cfa8778b8cf01a9fb7f9ef2d628b970328f4028bb2"
+    },
+    {
+      "path": "src/ride_104.inc",
+      "sha256": "7fe8c30f470d7d46302bd4cda677f69680534a4cb1875fc6a901e1f7eb39c517"
+    },
+    {
+      "path": "src/ride_start.h",
+      "sha256": "9bba84f7664d19638f418d745bdadd79c8effd8096e474a350883cb6bd1c002b"
+    },
+    {
+      "path": "src/trace_104.h",
+      "sha256": "309af41154f3899bff8037ef783d61805587e4a3bb40614faf2a0ce5b4d7acd1"
+    },
+    {
+      "path": "src/main.cpp",
+      "sha256": "e602601fb564bca235f5981c9ebd748715435197ecf96cf336d7486f527e93b2"
+    }
+  ]
+}

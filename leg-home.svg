@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+  <title>五连杆装配参考 · 轮轴居中 · 100 mm</title>
+  <defs>
+    <g id="pivot" stroke="#12324b" stroke-width=".35" fill="white">
+      <circle r="3"/><path d="M-5 0H5M0 -5V5"/>
+    </g>
+  </defs>
+  <rect width="210" height="297" fill="white"/>
+  <g font-family="Microsoft YaHei, sans-serif" fill="#12324b" text-anchor="middle" font-size="4">
+    <text x="105" y="21" font-size="7" font-weight="bold">五连杆装配参考  /  100 mm</text>
+    <text x="105" y="32">左右两侧共用 · 两膝向外 · 所有尺寸均量到轴心</text>
+    <g fill="none" stroke="#8297aa" stroke-width=".3">
+      <path d="M20 70H190M105 54V180M33.243 100.351H176.757" stroke-dasharray="2 1.5"/>
+      <path d="M85 65V49M125 65V49M85 52H125M105 170H193M190 70V170M188 70H192M188 170H192"/>
+      <path d="M65 70A20 20 0 0 0 67.748 80.117M145 70A20 20 0 0 1 142.252 80.117"/>
+    </g>
+    <text x="105" y="49">40 mm</text>
+    <text transform="translate(196 120) rotate(-90)">100 mm</text>
+    <text x="49" y="78">30.39°</text><text x="161" y="78">30.39°</text>
+    <path d="M85 70H125" stroke="#12324b" stroke-width="1"/>
+    <path d="M85 70L33.243 100.351M125 70L176.757 100.351" stroke="#007970" stroke-width="2"/>
+    <path d="M33.243 100.351L105 170L176.757 100.351" stroke="#446aab" stroke-width="1.4" fill="none"/>
+    <use href="#pivot" x="85" y="70"/><use href="#pivot" x="125" y="70"/>
+    <use href="#pivot" x="33.243" y="100.351"/><use href="#pivot" x="176.757" y="100.351"/>
+    <use href="#pivot" x="105" y="170"/>
+    <text x="85" y="62">舵机轴</text><text x="125" y="62">舵机轴</text>
+    <text x="25" y="108">膝轴</text><text x="176" y="110">膝轴</text>
+    <text x="105" y="183">轮轴</text>
+    <text x="105" y="92" fill="#007970">大腿 60 mm</text>
+    <text x="105" y="114" fill="#446aab">小腿 100 mm</text>
+    <text x="105" y="205">每个膝轴相对同侧舵机轴向外 51.76 mm，向下 30.35 mm。</text>
+    <text x="105" y="215">前膝朝车头，后膝朝车尾。先试装大腿，暂不闭合小腿。</text>
+    <path d="M80 241V247M80 244H130M130 241V247" stroke="#12324b" stroke-width=".4"/>
+    <text x="105" y="255">校验线 50 mm</text>
+    <text x="105" y="267">A4 纵向 · 100% 实际大小打印 · 关闭适应页面</text>
+  </g>
+</svg>

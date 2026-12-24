@@ -1,0 +1,59 @@
+{
+  "geometry": {
+    "hip_spacing_m": 0.04,
+    "crank_m": 0.06,
+    "rod_m": 0.1,
+    "wheel_radius_m": 0.0315,
+    "home_height_m": 0.1,
+    "wheel_track_m": 0.165,
+    "front_leg_wheel_offset_m": 0.02,
+    "rear_leg_wheel_offset_m": -0.0275,
+    "wheel_width_m": 0.025,
+    "crank_radius_m": 0.007,
+    "rod_radius_m": 0.006,
+    "hip_mount_m": 0.02,
+    "knee_outset_m": 0.01,
+    "shell_height_m": 0.047,
+    "head_length_m": 0.06,
+    "head_width_m": 0.145,
+    "tail_length_m": 0.045,
+    "tail_width_m": 0.05,
+    "battery_length_m": 0.025,
+    "battery_width_m": 0.05,
+    "shoulder_x_m": 0.0,
+    "shell_center_z_m": 0.0
+  },
+  "mass": {
+    "chassis_with_servos_kg": 0.3068,
+    "battery_kg": 0.070,
+    "crank_each_kg": 0.0201,
+    "rod_each_kg": 0.0161,
+    "wheel_each_kg": 0.0842
+  },
+  "encoder_filter": true,
+  "imu": {
+    "main_m": [0.042,-0.0055,0.0105],
+    "aux_m": [0.042,-0.0395,0.0105],
+    "acc_bias_g": [0.04034,-0.01022,0.04914],
+    "acc_scale": [1.00520,1.00535,1.01025],
+    "acc_sd_g": [0.0020,0.0020,0.0026],
+    "gyro_sd_dps": [0.055,0.061,0.058]
+  },
+  "actuation": {
+    "uq_max_v": 6.5,
+    "wheel_torque_per_v_nm": 0.008035206,
+    "wheel_rpm_per_v": 109.43,
+    "wheel_offsets_lr_v": [[0.560,0.587],[0.522,0.759]],
+    "wheel_torque_limit_nm": 0.065,
+    "wheel_torque_time_constant_s": 0.008,
+    "servo_stiffness_nm_per_rad": 3.5,
+    "servo_damping_nm_per_rad_s": 0.07,
+    "servo_torque_limit_nm": 0.34,
+    "servo_speed_rad_s": 5.0,
+    "leg_speed_m_s": 0.05,
+    "command_delay_s": 0.004
+  },
+  "contact": {
+    "wheel_friction": 0.8
+  }
+}

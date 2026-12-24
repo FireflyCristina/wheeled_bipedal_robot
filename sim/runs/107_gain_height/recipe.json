@@ -1,0 +1,32 @@
+{
+  "version": 107,
+  "source": "85ecad987d7460a639c2c4375d05327c7616cff45e8a5a407d64398291278cec",
+  "seed": 107000,
+  "validation_seed": 901107,
+  "device": "cuda",
+  "steps": 20,
+  "batch": 512,
+  "ticks": 160,
+  "val_ticks": 600,
+  "lr": 0.00015,
+  "clip": 1.0,
+  "patience": 5,
+  "weight": 0.65,
+  "height_mm": [
+    85,
+    95,
+    105,
+    115,
+    125,
+    135
+  ],
+  "gain": [
+    0.7,
+    0.85,
+    0.95,
+    1.0,
+    1.1,
+    1.2,
+    1.3
+  ]
+}

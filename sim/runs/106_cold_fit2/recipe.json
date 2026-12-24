@@ -1,0 +1,53 @@
+{
+  "version": "106_cold_fit2_v1",
+  "plant": {
+    "hub": 0.0265,
+    "radius": 0.033,
+    "footprint": 0.02,
+    "tread_mass_fraction": 0.22,
+    "hardening": 2.0,
+    "shear_ratio": 0.32,
+    "shear_damping_s": 0.006,
+    "motor_ms": 0.9,
+    "gain": 0.9,
+    "friction_share": 1.0,
+    "friction_speed": 1.0,
+    "mechanical_friction": true,
+    "command_ms": 2,
+    "servo_extra_ms": 6,
+    "imu_ms": 2,
+    "encoder_ms": 1,
+    "fixed_phase": true,
+    "rings": 96,
+    "columns": 5
+  },
+  "reward": {
+    "name": "pitch_bands_v1",
+    "trim": "instantaneous_com_axle",
+    "free_deg": [
+      5.0,
+      10.0,
+      15.0
+    ],
+    "danger_deg": 18.0,
+    "rate": [
+      0.025,
+      0.02,
+      0.015
+    ],
+    "soft_weight": 0.55,
+    "soft_deg": 15.0,
+    "danger_scale_rad": 0.09
+  },
+  "seed": 104069,
+  "lr": 0.0015,
+  "clip": 1.0,
+  "device": "cuda",
+  "batch": 512,
+  "ticks": 100,
+  "interval": 5,
+  "patience": 5,
+  "steps": 150,
+  "selection": "104_muJoCo_validation_return",
+  "width": 128
+}

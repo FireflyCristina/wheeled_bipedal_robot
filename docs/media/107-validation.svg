@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370"><title>107 · 756 条固定轨迹上的验证结果</title><rect width="1000" height="370" rx="14" fill="#0c1626"/><g font-family="system-ui,Microsoft YaHei,sans-serif" fill="#dce8f7" font-size="16">
+<text x="72" y="43" text-anchor="start" fill="#ecf5ff" font-size="21">验证分数</text>
+<text x="452" y="43" text-anchor="end" fill="#5ee0ca" font-size="19">0.6007 → 0.7357</text>
+<path d="M72 261.67h380" stroke="#30445a"/>
+<text x="60" y="266.67" text-anchor="end" fill="#a9bdd2" font-size="16">0.60</text>
+<path d="M72 203.33h380" stroke="#30445a"/>
+<text x="60" y="208.33" text-anchor="end" fill="#a9bdd2" font-size="16">0.65</text>
+<path d="M72 145.0h380" stroke="#30445a"/>
+<text x="60" y="150.0" text-anchor="end" fill="#a9bdd2" font-size="16">0.70</text>
+<path d="M72 86.67h380" stroke="#30445a"/>
+<text x="60" y="91.67" text-anchor="end" fill="#a9bdd2" font-size="16">0.75</text>
+<polyline points="72,260.83 91,230.36 110,214.49 129,209.34 148,198.86 167,185.86 186,178.62 205,168.6 224,156.91 243,154.14 262,149.85 281,141.81 300,134.67 319,125.18 338,121.43 357,117.66 376,113.62 395,111.6 414,107.89 433,105.52 452,103.4" fill="none" stroke="#5ee0ca" stroke-width="3"/>
+<circle cx="72" cy="260.83" r="4" fill="#5ee0ca"/>
+<text x="72" y="311" text-anchor="middle" fill="#a9bdd2" font-size="16">0</text>
+<circle cx="91" cy="230.36" r="2.6" fill="#5ee0ca"/>
+<circle cx="110" cy="214.49" r="2.6" fill="#5ee0ca"/>
+<circle cx="129" cy="209.34" r="2.6" fill="#5ee0ca"/>
+<circle cx="148" cy="198.86" r="2.6" fill="#5ee0ca"/>
+<circle cx="167" cy="185.86" r="4" fill="#5ee0ca"/>
+<text x="167" y="311" text-anchor="middle" fill="#a9bdd2" font-size="16">5</text>
+<circle cx="186" cy="178.62" r="2.6" fill="#5ee0ca"/>
+<circle cx="205" cy="168.6" r="2.6" fill="#5ee0ca"/>
+<circle cx="224" cy="156.91" r="2.6" fill="#5ee0ca"/>
+<circle cx="243" cy="154.14" r="2.6" fill="#5ee0ca"/>
+<circle cx="262" cy="149.85" r="4" fill="#5ee0ca"/>
+<text x="262" y="311" text-anchor="middle" fill="#a9bdd2" font-size="16">10</text>
+<circle cx="281" cy="141.81" r="2.6" fill="#5ee0ca"/>
+<circle cx="300" cy="134.67" r="2.6" fill="#5ee0ca"/>
+<circle cx="319" cy="125.18" r="2.6" fill="#5ee0ca"/>
+<circle cx="338" cy="121.43" r="2.6" fill="#5ee0ca"/>
+<circle cx="357" cy="117.66" r="4" fill="#5ee0ca"/>
+<text x="357" y="311" text-anchor="middle" fill="#a9bdd2" font-size="16">15</text>
+<circle cx="376" cy="113.62" r="2.6" fill="#5ee0ca"/>
+<circle cx="395" cy="111.6" r="2.6" fill="#5ee0ca"/>
+<circle cx="414" cy="107.89" r="2.6" fill="#5ee0ca"/>
+<circle cx="433" cy="105.52" r="2.6" fill="#5ee0ca"/>
+<circle cx="452" cy="103.4" r="4" fill="#5ee0ca"/>
+<text x="452" y="311" text-anchor="middle" fill="#a9bdd2" font-size="16">20</text>
+<text x="262" y="346" text-anchor="middle" fill="#a9bdd2" font-size="16">训练步</text>
+<text x="567" y="43" text-anchor="start" fill="#ecf5ff" font-size="21">摔倒轨迹数 / 756</text>
+<text x="947" y="43" text-anchor="end" fill="#ffbb62" font-size="19">123 → 14</text>
+<path d="M567 285.0h380" stroke="#30445a"/>
+<text x="555" y="290.0" text-anchor="end" fill="#a9bdd2" font-size="16">0</text>
+<path d="M567 225.0h380" stroke="#30445a"/>
+<text x="555" y="230.0" text-anchor="end" fill="#a9bdd2" font-size="16">40</text>
+<path d="M567 165.0h380" stroke="#30445a"/>
+<text x="555" y="170.0" text-anchor="end" fill="#a9bdd2" font-size="16">80</text>
+<path d="M567 105.0h380" stroke="#30445a"/>
+<text x="555" y="110.0" text-anchor="end" fill="#a9bdd2" font-size="16">120</text>
+<polyline points="567,100.5 586,124.5 605,141.0 624,151.5 643,162.0 662,181.5 681,192.0 700,205.5 719,219.0 738,223.5 757,228.0 776,238.5 795,244.5 814,255.0 833,258.0 852,259.5 871,262.5 890,262.5 909,264.0 928,264.0 947,264.0" fill="none" stroke="#ffbb62" stroke-width="3"/>
+<circle cx="567" cy="100.5" r="4" fill="#ffbb62"/>
+<text x="567" y="311" text-anchor="middle" fill="#a9bdd2" font-size="16">0</text>
+<circle cx="586" cy="124.5" r="2.6" fill="#ffbb62"/>
+<circle cx="605" cy="141.0" r="2.6" fill="#ffbb62"/>
+<circle cx="624" cy="151.5" r="2.6" fill="#ffbb62"/>
+<circle cx="643" cy="162.0" r="2.6" fill="#ffbb62"/>
+<circle cx="662" cy="181.5" r="4" fill="#ffbb62"/>
+<text x="662" y="311" text-anchor="middle" fill="#a9bdd2" font-size="16">5</text>
+<circle cx="681" cy="192.0" r="2.6" fill="#ffbb62"/>
+<circle cx="700" cy="205.5" r="2.6" fill="#ffbb62"/>
+<circle cx="719" cy="219.0" r="2.6" fill="#ffbb62"/>
+<circle cx="738" cy="223.5" r="2.6" fill="#ffbb62"/>
+<circle cx="757" cy="228.0" r="4" fill="#ffbb62"/>
+<text x="757" y="311" text-anchor="middle" fill="#a9bdd2" font-size="16">10</text>
+<circle cx="776" cy="238.5" r="2.6" fill="#ffbb62"/>
+<circle cx="795" cy="244.5" r="2.6" fill="#ffbb62"/>
+<circle cx="814" cy="255.0" r="2.6" fill="#ffbb62"/>
+<circle cx="833" cy="258.0" r="2.6" fill="#ffbb62"/>
+<circle cx="852" cy="259.5" r="4" fill="#ffbb62"/>
+<text x="852" y="311" text-anchor="middle" fill="#a9bdd2" font-size="16">15</text>
+<circle cx="871" cy="262.5" r="2.6" fill="#ffbb62"/>
+<circle cx="890" cy="262.5" r="2.6" fill="#ffbb62"/>
+<circle cx="909" cy="264.0" r="2.6" fill="#ffbb62"/>
+<circle cx="928" cy="264.0" r="2.6" fill="#ffbb62"/>
+<circle cx="947" cy="264.0" r="4" fill="#ffbb62"/>
+<text x="947" y="311" text-anchor="middle" fill="#a9bdd2" font-size="16">20</text>
+<text x="757" y="346" text-anchor="middle" fill="#a9bdd2" font-size="16">训练步</text>
+</g></svg>
